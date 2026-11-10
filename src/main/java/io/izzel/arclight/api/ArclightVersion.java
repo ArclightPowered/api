@@ -26,6 +26,8 @@ public class ArclightVersion {
     public static final ArclightVersion GROUP_OF_SOLDIERS = new ArclightVersion("1.21.11", 12111, "v1_21_R7", "GroupOfSoldiers");
     /** 斗 / Dipper — Minecraft 26.1.2; CraftBukkit no longer uses a versioned package. */
     public static final ArclightVersion DIPPER = new ArclightVersion("26.1.2", 26102, "", "Dipper");
+    /** 天渊 / Celestial Spring — Minecraft 26.3. */
+    public static final ArclightVersion CELESTIAL_SPRING = new ArclightVersion("26.3", 26300, "", "CelestialSpring");
 
     private final String name;
     private final int num;
