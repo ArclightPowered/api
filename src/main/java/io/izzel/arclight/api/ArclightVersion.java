@@ -28,6 +28,8 @@ public class ArclightVersion {
     public static final ArclightVersion DIPPER = new ArclightVersion("26.1.2", 26102, "", "Dipper");
     /** 天渊 / Celestial Spring — Minecraft 26.3. */
     public static final ArclightVersion CELESTIAL_SPRING = new ArclightVersion("26.3", 26300, "", "CelestialSpring");
+    /** 玉井 / Jade Well — Minecraft 26.4.1. */
+    public static final ArclightVersion JADE_WELL = new ArclightVersion("26.4.1", 26401, "", "JadeWell");
 
     private final String name;
     private final int num;
